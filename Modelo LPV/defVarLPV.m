@@ -87,10 +87,10 @@ A(:,2) = [1; -B_eq/J_eq; -(P_p/L_q)*(lambda_m+L_d*i_ds_0); (L_q/L_d)*i_qs_0*P_p;
 A(:,3) = [0; (3*P_p/(2*J_eq))*(lambda_m+(L_d-L_q)*i_ds_0); -1/L_q*Rs_0; L_q*P_p*omega_m_0/L_d; 0; 3*Rs_0*i_qs_0/C_ts];
 A(:,4) = [0; 3*P_p*(L_d-L_q)*i_qs_0/(2*J_eq); -P_p*omega_m_0*L_d/L_q; -Rs_0/L_d; 0; 3*Rs_0*i_ds_0/C_ts];
 A(:,5) = [0; 0; 0; 0; -Rs_0/L_ls; 0];
-A(:,6) = [0; 0; -R_sREF*alpha_Cu*i_qs_0/L_q; -R_sREF*alpha_Cu*i_ds_0/L_d; 0; 1/C_ts * (3*R_sREF*alpha_Cu*(i_qs_0^2 + i_ds_0^2)/2 - 1/R_ts_amb)];
+A(:,6) = [0; 0; 0; 0; 0; -1/(C_ts * R_ts_amb)];
 
 B = zeros(6,5);
-B(2,4) = 1/(r*J_eq);
+B(2,4) = -1/(r*J_eq);
 B(3,1) = 1/L_q;
 B(4,2) = 1/L_d;
 B(5,3) = 1/L_ls;
