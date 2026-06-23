@@ -77,8 +77,8 @@ T_l_0 = (3/2)*P_p*r*i_qs_0*(lambda_m+(L_d-L_q)*i_ds_0);
 T_ld_0 = T_l_0 - g * k_l*sin(theta_m_0/r);
 
 % Parámetros equivalentes
-B_eq = b_m-b_l/r^2;
-J_eq = J_m - J_l/r^2;
+B_eq = b_m + b_l/r^2;
+J_eq = J_m + J_l/r^2;
 disp('Parámetros de planta y punto de operación cargados exitosamente en el Workspace.');
 
 
