@@ -1,0 +1,38 @@
+# === Caché de Simulink ===
+*.slxc
+slprj/
+**/slprj/
+**/varcache/
+checksumOfCache.mat
+varInfo.mat
+simulink_cache.xml
+
+# === Archivos de respaldo / autosave de MATLAB y Simulink ===
+*.asv
+*.autosave
+*.m~
+*.slx.r*
+*.slx.original
+*.mdl.r*
+*.bak
+
+# === Archivos temporales y de compilación de MATLAB ===
+*.mex*
+*.o
+*.obj
+codegen/
+*.slxc.tmp
+
+# === MAT-files generados/intermedios ===
+# OJO: si algún .mat es un dato de entrada que SÍ quieres versionar,
+# coméntalo o agrega una excepción con "!nombre.mat"
+# Por ahora ignoro solo los de caché (ya cubiertos arriba).
+# Si quieres ignorar TODOS los .mat, descomenta la línea siguiente:
+# *.mat
+
+# === Sistema operativo ===
+Thumbs.db
+ehthumbs.db
+Desktop.ini
+.DS_Store
+$RECYCLE.BIN/
