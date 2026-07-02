@@ -2,9 +2,17 @@
 addpath('..\..\Parámetros de la planta');
 addpath('..\..\Diagramas LTI');
 addpath('..\..\Diagramas Sistema NL BASE');
-
+addpath('..\..\5.2.1\A');
+addpath('..\..\5.2.1\B');
+addpath('..\..\5.2.1\C');
+addpath('..\..\5.2.1\D');
+addpath('..\..\5.2.2');
+addpath('..\..\5.2.3');
+addpath('..\..\5.2.4');
 
 
 % Opcional: Mostrar un mensaje en consola para confirmar
 disp('Rutas agregadas exitosamente al Path.');
 Parametros_planta
+disp('Ganancias agregadas.')
+Ganancias
