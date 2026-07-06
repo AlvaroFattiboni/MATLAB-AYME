@@ -27,3 +27,7 @@ tau = 1; %Desfasaje
 t1 = t_acc;
 t2 = t1+t_cru;
 t3 = t2+t_acc;
+
+Ko_theta_a = 3*3200;          % 9600      (antes 6400)
+Ko_omega_a = 3*3200^2;        % 3.072e7   (antes 1.024e7)
+Ko_d_a     = -3200^3;    % ≈ -6.48e5  (rama nueva
