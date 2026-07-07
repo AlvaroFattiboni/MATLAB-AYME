@@ -9,8 +9,8 @@ addpath('..\..\5.2.1\D');
 addpath('..\..\5.2.2');
 addpath('..\..\5.2.3');
 addpath('..\..\5.2.4');
-addpath('..\..\5.2.5');
-
+addpath('..\..\5.2.5\A');
+addpath('..\..\5.2.5\B');
 
 % Opcional: Mostrar un mensaje en consola para confirmar
 disp('Rutas agregadas exitosamente al Path.');
