@@ -1,3 +1,4 @@
+clear,clc
 % Agregamos las rutas relativas al path de MATLAB
 addpath('..\..\Parámetros de la planta');
 addpath('..\..\Diagramas LTI');
@@ -19,3 +20,4 @@ disp('Ganancias agregadas.')
 Ganancias
 disp('Correcciones del 5.2.5.a aplicadas')
 calculos
+parametros_sensor
