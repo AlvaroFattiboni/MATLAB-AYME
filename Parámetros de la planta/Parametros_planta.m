@@ -10,7 +10,7 @@ m = 1.0;            % Masa del brazo [kg]
 l_cm = 0.25;        % Longitud al centro de masa [m]
 J_cm = 0.0208;      % inercia equivalente en el centro de masa [kg.m^2]
 l_l = 0.50;         % Longitud total del brazo [m]
-m_l = 0.0;          % Masa de carga útil en el extremo (Nominal = 0 kg, Max = 1.5 kg)
+m_l = 0;          % Masa de carga útil en el extremo (Nominal = 0 kg, Max = 1.5 kg)
 b_l = 0.1;          % Coef. de fricción viscosa nominal de la articulación [N.m/(rad/s)]
 
 % Cálculos derivados de la carga (Ec. 1.1 y 1.2)

@@ -7,4 +7,4 @@ wn_sp = 2000*3;
 z_sp = 1;
 
 %% Sensor de temperatura
-tau_st = 20;
+tau_st = 0.05;

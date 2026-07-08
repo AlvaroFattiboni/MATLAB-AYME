@@ -11,6 +11,11 @@ addpath('..\..\5.2.2');
 addpath('..\..\5.2.3');
 addpath('..\..\5.2.4');
 addpath('..\..\5.2.5');
+addpath('..\..\5.2.5\A');
+addpath('..\..\5.2.5\B');
+addpath('..\..\5.2.5\C');
+addpath('..\..\5.2.5\D');
+addpath('..\..\5.2.5\E');
 
 
 % Opcional: Mostrar un mensaje en consola para confirmar
@@ -21,3 +26,4 @@ Ganancias
 disp('Correcciones del 5.2.5.a aplicadas')
 calculos
 parametros_sensor
+parametros_Inversor
