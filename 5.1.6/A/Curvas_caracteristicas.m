@@ -29,3 +29,4 @@ xlabel('$i_{qs}^r(t)$ [A]', 'Interpreter', 'latex');
 ylabel('$T_m(t)$ [N$\cdot$m]', 'Interpreter', 'latex');
 title('Curvas cuasi-estacionarias $T_m$ vs $i_{qs}^r$', 'Interpreter', 'latex');
 legend('Interpreter', 'latex', 'Location', 'best');
+disp([min(T.i_qs_NL), max(T.i_qs_NL)])

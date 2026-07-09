@@ -71,12 +71,12 @@ function ExportadorScopes()
             ax.Title.FontWeight = 'bold';
             
             % % Etiquetas de los ejes (forzar visibilidad y nombres genéricos)
-            % textoX = strtrim(string(ax.XLabel.String));
-            % if textoX == "" || contains(textoX, "Time", 'IgnoreCase', true)
-            %     xlabel(ax, 'Eje X', 'Visible', 'on');
-            % else
-            %     ax.XLabel.Visible = 'on';
-            % end
+            textoX = strtrim(string(ax.XLabel.String));
+            if textoX == "" || contains(textoX, "Time", 'IgnoreCase', true)
+                xlabel(ax, '[s]', 'Visible', 'on');
+            else
+                ax.XLabel.Visible = 'on';
+            end
             
             textoY = strtrim(string(ax.YLabel.String));
             if textoY == ""
