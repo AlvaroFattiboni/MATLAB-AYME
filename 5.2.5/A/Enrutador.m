@@ -16,6 +16,7 @@ addpath('..\..\5.2.5\B');
 addpath('..\..\5.2.5\C');
 addpath('..\..\5.2.5\D');
 addpath('..\..\5.2.5\E');
+addpath('..\..\5.2.6');
 
 
 % Opcional: Mostrar un mensaje en consola para confirmar
@@ -27,3 +28,4 @@ disp('Correcciones del 5.2.5.a aplicadas')
 calculos
 parametros_sensor
 parametros_Inversor
+Ts = 2*pi/(12*5000)
